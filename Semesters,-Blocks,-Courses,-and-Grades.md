@@ -33,6 +33,8 @@ In a high school context, you might create a block for each period that you teac
 
 A teacher will only see submissions in their Quest Approvals tab from students that have a course in a "block" where they are the current teacher. This is indicated by the "My Blocks" button at the top of the Quest Approval page. To see submissions from all Blocks, click the "All" button.
 
+If you don't need this feature, you can delete all the Blocks except one and rename it "default" or something similar.
+
 ## Courses
 
 _Admin > Courses_
@@ -51,6 +53,4 @@ To add a course as a prerequisite for a badge or quest, you will need to edit th
 
 Grade can also be  used to group students based on the content that should be available to them.  Grades can be used as a prerequisite for badges and quests.
 
-Currently, grades can only be edited in the Admin site (under the courses section).
-
-
+Currently, grades can only be edited in the Admin site (under the courses section).  If you don't need this feature, you can delete all the grades except one and rename it "default" or something similar.
