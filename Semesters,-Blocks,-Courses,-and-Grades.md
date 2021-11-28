@@ -1,6 +1,6 @@
 Semesters, Courses, and Blocks are the three main structures for organizing groups of students.  All three can be used concurrently, and each have slightly different uses, as explained below.
 
-When a student joins a course, they must select a Semester, Block, Course, and Grade.
+When a student joins a course, they must select a [Semester](#Semesters), [Block](#Blocks), [Course](#Courses), and [Grade](#Grades).
 
 ## Semesters
 
@@ -49,8 +49,8 @@ To add a course as a prerequisite for a badge or quest, you will need to edit th
 5. In the next field, Prerequisite, start typing in the name of the course and select the one you want
 6. Selecting NOT means that this quest or badge will only be available to students who are not in this course.
 
-## Grade
+## Grades
 
-Grade can also be  used to group students based on the content that should be available to them.  Grades can be used as a prerequisite for badges and quests.
+Grades can also be  used to group students based on the content that should be available to them.  Grades can be used as a prerequisite for badges and quests.
 
 Currently, grades can only be edited in the Admin site (under the courses section).  If you don't need this feature, you can delete all the grades except one and rename it "default" or something similar.
