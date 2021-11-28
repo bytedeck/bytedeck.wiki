@@ -4,7 +4,7 @@ When a student joins a course, they must select a [Semester](#Semesters), [Block
 
 ## Semesters
 
-A Semester is used to group students in time, and has a start and end date.  Unlike Courses and Blocks, a semesters is only used once, and there can never be more than one active semester at a time. Semesters are also used to calculate a students current percentage mark, if you are using that feature.
+A Semester is used to group students in time, and has a start and end date.  Unlike Courses and Blocks, a semesters is only used once, and there can never be more than one active semester at a time. Semesters are also used to calculate a student's current percentage mark, if you are using the [[Mark Calculations]] feature.
 
 ### Creating a new Semester
 
