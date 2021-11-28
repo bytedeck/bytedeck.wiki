@@ -2,7 +2,11 @@ Semesters, Courses, and Blocks are the three main structures for organizing grou
 
 ## Semesters
 
-A Semester is used to group students in time, and has a start and end date.  Unlike Courses and Blocks, a semesters is only used once, and there can never be more than one active semester at a time. 
+A Semester is used to group students in time, and has a start and end date.  Unlike Courses and Blocks, a semesters is only used once, and there can never be more than one active semester at a time. Semesters are also used to calculate a students current percentage mark, if you are using that feature.
+
+### Creating a new Semester
+
+New decks come pre-loaded with a single Semester, which is active by default.   If you are using the "Mark Calculations" feature of bytedeck, then you will need to edit the default Semester to use the correct First and Last day.  When editing a Semester, you will see an option "via Admin" that will allow you to enter dates that you want excluded in the [[mark calculations]]
 
 When an active Semester is closed:
 * all announcements are archived (they are moved to the Announcements page's Archive tab and are no longer visible to students)
