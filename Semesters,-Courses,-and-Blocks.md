@@ -2,7 +2,7 @@ Semesters, Courses, and Blocks are the three main structures for organizing grou
 
 ## Semesters
 
-A Semester is used to group students in time, and has a start and end date.  Unlike Courses and Blocks, Semesters are only used once, and there can only ever be one active semester at a time. 
+A Semester is used to group students in time, and has a start and end date.  Unlike Courses and Blocks, a semesters is only used once, and there can never be more than one active semester at a time. 
 
 When an active Semester is closed:
 * all announcements are archived (they are moved to the Announcements page's Archive tab and are no longer visible to students)
