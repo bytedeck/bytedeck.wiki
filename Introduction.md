@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 Blurb welcoming people to the official documentation
 ### About ByteDeck
 General information on what ByteDeck is
