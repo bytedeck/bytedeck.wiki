@@ -1,6 +1,6 @@
 Links to go here..
 
-* [Introduction]
+* Introduction
 * Frequesntly asked questions
 * Troubleshooting
 * List of features
