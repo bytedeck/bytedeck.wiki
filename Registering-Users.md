@@ -1,5 +1,6 @@
 ### Before Sharing your Deck
 **Before you invite users to join your deck**, you will need to set an access code. You can set this in the "Access Code" field in the site configuration page.
+
 You will also need to be sure that you have created a semester and the correct semester is selected in the site configuration page.
 
 
