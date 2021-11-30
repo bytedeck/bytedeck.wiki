@@ -1,7 +1,7 @@
 Links to go here..
 
 * [[Introduction]]
-* Frequently asked questions
+* [[Frequently asked questions]]
 * Troubleshooting
 * List of features
 * Documentation changelog (maybe not)
