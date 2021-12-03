@@ -1,5 +1,7 @@
 Welcome to the bytedeck wiki!
 
+Use the search bar to the right to find a specific topic.
+
 * [[Introduction]]
 * [[Frequently asked questions]]
 * Troubleshooting
