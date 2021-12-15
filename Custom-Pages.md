@@ -18,10 +18,10 @@ You can create as many custom pages as you like.
 
 ### Adding the page to your Deck
 
-An easy way to add your page to your deck, is through your deck's customizable menu:
+An easy way to add your page to your deck is through your deck's customizable menu:
 
 1. From your deck, open the hamburger menu ☰ at the top right
-1. Chose edit this list, which will take you to the "Menu items" list in the Site Administration area.
+1. Chose "edit this list", which will take you to the "Menu items" list in the Site Administration area.
 1. Click the "+ Add new menu item" button at the top right
 1. Create your menu item:
    1. Label: the text that will appear in the menu, e.g: About
