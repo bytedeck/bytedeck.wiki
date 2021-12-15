@@ -1,4 +1,4 @@
-You can create custom "flat" pages for your deck (i.e. static, non-interactive pages), which you can then link to from quests, announcements, or you can add them to your customizable menu at the top right, or link to them from wherever you like.
+You can create custom "flat" webpages for your deck (i.e. static, non-interactive pages), which you can then link to from quests, announcements, or you can add them to your customizable menu at the top right, or link to them from wherever you like.
 
 You can create as many custom pages as you like.
 
