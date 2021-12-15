@@ -1,4 +1,4 @@
-You can create custom static pages for your deck, which you can then link to from quests, announcements, or you can add them to your customizable menu at the top right, or link to them from wherever you like.
+You can create custom "flat" pages for your deck (i.e. static, non-interactive pages), which you can then link to from quests, announcements, or you can add them to your customizable menu at the top right, or link to them from wherever you like.
 
 You can create as many custom pages as you like.
 
@@ -9,13 +9,27 @@ You can create as many custom pages as you like.
 1. Here you will see a list of your custom pages, which will be empty the first time you go here.
 1. Click the "+ Add flat page" button at the top right
 1. Create your custom page:
-   1. URL: must start and end with a slash "/".  For example if you put "/test/" then your page can be found at  "yoursite.bytedeck.com/pages/test/"
+   1. URL: must start and end with a slash `/`.  For example if you put "/about/" then your page can be found at  `yoursite.bytedeck.com/pages/about/`
    1. Title: this will be the main heading at the top of your page.
    1. Content: fill it with whatever you like!
-   1. Sites: you MUST select bytedeck.com or your page won't be accessible.
+   1. Sites: you MUST select `bytedeck.com` or your page won't be accessible.
    1. Advanced options - Registration required: if this is ticked, then your custom page will only be accessible by users logged into your deck.  If left unticked, then the site can be viewed by anyone with the link.
    1. Advanced options - Template name: leave this blank.
 
 ### Adding the page to your Deck
+
+An easy way to add your page to your deck, is through your deck's customizable menu:
+
+1. From your deck, open the hamburger menu ☰ at the top right
+1. Chose edit this list, which will take you to the "Menu items" list in the Site Administration area.
+1. Click the "+ Add new menu item" button at the top right
+1. Create your menu item:
+   1. Label: the text that will appear in the menu, e.g: About
+   1. Fa Icon: An customizable icon, Enter any of the icon names from [Font Awesome](https://fontawesome.com/v4.7/icons/).  By default it uses `link` which displays a hyperlink symbol 🔗
+   1. Url: the URL you want the menu item to link to for example: https://yoursite.bytedeck.com/pages/about/  (note that menu items can link externally to other webpages as well)
+   1. Sort order: allows you to sort the menu items as you like.
+
+
+
 
 
