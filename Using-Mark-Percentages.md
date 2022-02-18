@@ -13,13 +13,13 @@ To enable this feature, tick the "Use mark percentages" options in your deck's c
 Once turned on, percentages will now appear in several places.
 
 * On the Students page a "Mark" column will now be available to display:
-![Activating the Mark column on the Students page](/images/using-mark-calcs/students-marks.jpg)
+[[/images/using-mark-calcs/students-marks.jpg]]
 
 * On each individual student's profile, a new button will appear to take them to their Mark Calculations page:
-![Mark calculations page button on student profiles](/images/using-mark-calcs/profile-mark-calculations.jpg)
+[[/images/using-mark-calcs/profile-mark-calculations.jpg]]
 
 * Also, the XP displayed in a student's header bar will become a link to that student's Mark Calculations page
-![Mark calculations page button on student profiles](/images/using-mark-calcs/xp-header-mark-calcs.jpg)
+[[/images/using-mark-calcs/xp-header-mark-calcs.jpg]]
 
 ## Settings Used in the Conversion Calculations
 
@@ -31,7 +31,7 @@ Each course in your deck has a setting "XP for 100%".   You can edit this from t
 
 This number should be the XP value a student needs to earn in order to achieve a mark of 100%.
 
-![](images/using-mark-calcs/course-xp-for-100.jpg)
+[[images/using-mark-calcs/course-xp-for-100.jpg]]
 
 For example, the default is 1000, which means if a student has 686 XP at the end of the course, then they will have 68.6%.
 
@@ -55,4 +55,4 @@ The explanation given on this page is slightly different (it takes an extrapolat
 
 For instructors to access a student's Mark Calculations page, click the blue graph icon on the student's profile.
 
-![Mark calculations page button on student profiles](/images/using-mark-calcs/profile-mark-calculations.jpg)
+[[/images/using-mark-calcs/profile-mark-calculations.jpg]]
