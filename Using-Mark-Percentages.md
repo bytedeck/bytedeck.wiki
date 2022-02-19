@@ -6,7 +6,7 @@ If you would like to see options for other methods of converting XP to %, or hav
 
 ## Turning on Mark Percentages
 
-To enable this feature, tick the "Use mark percentages" options in your deck's configuration settings (Admin > Site Configuration):
+To enable this feature, tick the "Use mark percentages" option in your deck's configuration settings (Admin > Site Configuration):
 
 [[/images/using-mark-calcs/use-mark-percentages.jpg]]
 
