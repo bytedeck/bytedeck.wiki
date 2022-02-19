@@ -10,7 +10,7 @@ To enable this feature, tick the "Use mark percentages" option in your deck's co
 
 [[/images/using-mark-calcs/use-mark-percentages.jpg]]
 
-Once turned on, percentages will now appear in several places.
+Once turned on, percentages will now appear in several places:
 
 * On the Students page a "Mark" column will now be available to display:
 [[/images/using-mark-calcs/students-marks.jpg]]
