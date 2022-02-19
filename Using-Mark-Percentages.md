@@ -1,6 +1,6 @@
 By default, your deck will only use XP, for you to interpret however you like.
 
-However, with a little bit of setup your deck can convert that XP into a percentage. For example, maybe 500 becomes 50.0%.  The method used to calculate a percentage mark from XP won't be helpful for all use cases, so you'll have to decide for yourself.
+However, with a little bit of setup your deck can convert that XP into a percentage. For example, maybe 500XP becomes 50.0%.  The method used to calculate a percentage mark from XP won't be helpful for all use cases, so you'll have to decide for yourself.
 
 If you would like to see options for other methods of converting XP to %, or have questions about the explanation below, please let us know in the [discussion forum](https://github.com/bytedeck/bytedeck/discussions) (you will need to be signed in with a free Github account to post).
 
