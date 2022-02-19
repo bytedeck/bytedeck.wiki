@@ -39,7 +39,7 @@ If you changed "XP for 100%" to 800, then a student with 686 XP at the end of th
 
 ### Semester Length
 
-The First Day and Last Day of your active semester (Admin > Semesters) need to be accurate if you are using the matk percentage feature.  This is because the XP to percentage conversion takes into account how far through the course the student is.  
+The First Day and Last Day of your active semester (Admin > Semesters) need to be accurate if you are using the mark percentage feature.  This is because the XP to percentage conversion takes into account how far through the course the student is.  
 
 Currently, the conversion currently assumes that students are expected to earn XP at a uniform rate throughout the course.  This assumption will not be accurate for many use cases, and may make this feature ineffective for you.
 
