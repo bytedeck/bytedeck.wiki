@@ -1,10 +1,14 @@
-Semesters, Courses, and Blocks are the three main structures for organizing groups of students.  All three can be used concurrently, and each have slightly different uses, as explained below.
+Semesters, Courses, and Groups are the three main structures for organizing groups of students.  All three can be used concurrently, and each have slightly different uses, as explained below.  Badges can also be used to group student, but badges are not covered in this article
 
-When a student joins a course, they must select a [Semester](#Semesters), [Block](#Blocks), [Course](#Courses), and [Grade](#Grades).
+When a student joins a course, they must select a [Semester](#Semesters), [Group](#Group), and [Course](#Courses).
 
 ## Semesters
 
-A Semester is used to group students in time, and has a start and end date.  Unlike Courses and Blocks, a semesters is only used once, and there can never be more than one active semester at a time. Semesters are also used to calculate a student's current percentage mark, if you are using the [[Mark Calculations]] feature.
+A Semester is used to group students in time; it has a start date and an end date.  Unlike Courses and Groups, a semester is only used once, and there can never be more than one active semester at a time. When a semester if over, it should be closed, and a new semester should be created for a new period of time.  This indicates the end of a course (or group of courses) or school year, or training period, etc.. If you are using the optional [[Mark Calculations]] feature, then accurate semester dates are needed to calculate a student's current percentage mark, 
+
+### The Default Semester
+
+...
 
 ### Creating a new Semester
 
@@ -49,8 +53,3 @@ To add a course as a prerequisite for a badge or quest, you will need to edit th
 5. In the next field, Prerequisite, start typing in the name of the course and select the one you want
 6. Selecting NOT means that this quest or badge will only be available to students who are not in this course.
 
-## Grades
-
-Grades can also be  used to group students based on the content that should be available to them.  Grades can be used as a prerequisite for badges and quests.
-
-Currently, grades can only be edited in the Admin site (under the courses section).  If you don't need this feature, you can delete all the grades except one and rename it "default" or something similar.
