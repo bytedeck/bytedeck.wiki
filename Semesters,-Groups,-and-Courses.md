@@ -77,15 +77,21 @@ Note that only students that have joined a course in the active semester count t
 
 _Admin > Groups
 
-Blocks are used to group cohorts of students together under a teacher.  
+Groups are used to group cohorts of students together under a teacher. If you only use your deck to teach a single group of students, then you can probably ignore the Groups feature.
 
-Each block is assigned a teacher, which allows for multiple teachers to teach the same courses together, on the same deck.
+New decks come pre-loaded with a single Group.
+> ![image](https://github.com/bytedeck/bytedeck/assets/10604391/e10c0ee5-a925-459e-a9d7-11fcc01f7fb8)
 
-In a high school context, you might create a block for each period that you teach, for example, "A" Block and "B" Block, etc.  There are more creative and collaborative was to use blocks, however.  For example, different teachers at different school could teach using a shared deck.
+Each group is assigned a teacher, which allows for multiple teachers to teach together, using the same deck. The owner of the deck is automatically assigned as the Default group's teacher, when your deck is created.
 
-A teacher will only see submissions in their Quest Approvals tab from students that have a course in a "block" where they are the current teacher. This is indicated by the "My Blocks" button at the top of the Quest Approval page. To see submissions from all Blocks, click the "All" button.
+In a high school context, you might create a group for each period that you teach, for example, "A" Block and "B" Block, etc.  There are more creative and collaborative was to use blocks, however.  For example, different teachers at different school could teach using a shared deck.
 
-If you don't need this feature, you can delete all the Blocks except one and rename it "default" or something similar.
+The label for "Group" can be changed to fit your educational context. For example, I use "Block" in my deck because I teach in a high school with four different time blocks. Set this in _Admin > Site Configuration_:
+> ![image](https://github.com/bytedeck/bytedeck/assets/10604391/8d5491d7-463c-4fb1-849a-a85046700098)
+
+A teacher will only see student submissions in their Quest Approvals tab from students that have a course in a group where they are the assigned teacher. This is indicated by the "My Blocks" button at the top of the Quest Approval page. To see submissions from all Blocks, click the "All" button.
+   > ![image](https://github.com/bytedeck/bytedeck/assets/10604391/d743bcf0-cc2b-4689-8070-4b7a4b907db3)
+
 
 ***
 
@@ -94,12 +100,3 @@ If you don't need this feature, you can delete all the Blocks except one and ren
 _Admin > Courses_
 
 A course is used to group students based on the content that should be available to them.  Courses can be used as a prerequisite for badges and quests.
-
-To add a course as a prerequisite for a badge or quest, you will need to edit them [[via Admin]]:
-1. Click the Edit button on the quest
-2. Click the Via Admin button
-3. Scroll to the bottom Prereqs section:
-4. Under "Type of Preprequisite" choose "course"
-5. In the next field, Prerequisite, start typing in the name of the course and select the one you want
-6. Selecting NOT means that this quest or badge will only be available to students who are not in this course.
-
