@@ -11,7 +11,7 @@ The quest maps in Bytedeck provide a visual way for staff and students to see ho
 Maps are accessed through the main menu on the left side: 
 > ![image](https://github.com/user-attachments/assets/af5d9d81-f238-4f1c-90e8-b1733511bcde)
 
-For some examples of how quest maps can look if your prerequisites are set up well, see the examples section at the bottom of this article.
+For some examples of how quest maps can look if your prerequisites are set up well, see the [examples section](#example-quest-maps) at the bottom of this article.
 
 ***
 
@@ -39,7 +39,7 @@ Work in progress...
 
 ***
 
-### Example Quest Maps:
+### Example Quest Maps
 
 Work in progress...
 
