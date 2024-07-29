@@ -15,7 +15,33 @@ For some examples of how quest maps can look if your prerequisites are set up we
 
 ***
 
+### Creating Maps
+
+Work in progress...
+
+***
+
+### Connecting Maps
+
+Work in progress...
+
+***
+
+### Prerequisites, Campaigns, and Badges
+
+Work in progress...
+
+***
+
+### Troubleshooting
+
+Work in progress...
+
+***
+
 ### Example Quest Maps:
+
+Work in progress...
 
 An initial quest map
 ![image](https://github.com/user-attachments/assets/200c56b9-0cf2-41ea-94d1-7945b7361d2a)
