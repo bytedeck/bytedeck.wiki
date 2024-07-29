@@ -46,6 +46,6 @@ Work in progress...
 1. An initial quest map:
 > ![image](https://github.com/user-attachments/assets/200c56b9-0cf2-41ea-94d1-7945b7361d2a)
 
-2. A connected map for the "Introduction to 3D Modelling and Animation" course:
+2. A connected map for the "Introduction to 3D Modelling & Animation" course:
 > ![image](https://github.com/user-attachments/assets/225a0da3-2a17-42d2-9874-821a9b7c30fc)
 
