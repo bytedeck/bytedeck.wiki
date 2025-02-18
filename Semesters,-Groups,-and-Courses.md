@@ -75,7 +75,7 @@ Note that only students that have joined a course in the active semester count t
 
 # Groups
 
-_Admin > Groups
+_Admin > Groups_
 
 Groups are used to group cohorts of students together under a teacher. If you only use your deck to teach a single group of students, then you can probably ignore the Groups feature.
 
@@ -100,3 +100,21 @@ A teacher will only see student submissions in their Quest Approvals tab from st
 _Admin > Courses_
 
 A course is used to group students based on the content that should be available to them.  Courses can be used as a prerequisite for badges and quests.
+
+## Students in more than one course
+
+If you are running more than one course within your deck, and you have a student who is taking more than one of your courses at the same time, here's one method to handle it (I have multiple students in different courses all the time, I've even had a student in 3 courses at once!)
+
+1. On the student's profile click "Add" button on the course list.  They can't be added to the same course in the same group (block for me) but they can be added to a different course in a different group.
+![image](https://user-images.githubusercontent.com/10604391/204054059-b87ef6f1-edac-41f1-8598-9d241e83834c.png)
+2. Once they are in two courses, it will appear in various places:
+
+**Profile:**
+![image](https://user-images.githubusercontent.com/10604391/204054221-57f2887c-360a-4c77-8e43-178a26c7518d.png)
+
+**Student list** (I have 3 multi-course students currently):
+![image](https://user-images.githubusercontent.com/10604391/204054654-72920305-0ee4-4f7d-9306-2f082178a698.png)
+
+4. Currently XP (and % marks) is currently split evenly between courses (adjustments have to be made manually) and there is no way to assign specific XP to specific courses,  However the plan was to 1. Have XP assigned to a course based on something, like a tag, and/or, allow for students to choose which course they are submitting each quest for, when they submit.
+
+
