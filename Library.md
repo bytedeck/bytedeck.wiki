@@ -1,129 +1,98 @@
-# Overview
-This guide explains how to use the shared **Library**, an experimental feature for sharing and importing quests and campaigns across decks.
+The **Shared Library** is a cross-deck collection of quests and campaigns. Staff on any deck can browse it, import content into their own deck, and share their own content back so other decks can use it.
 
-This guide has 4 parts:
+It is an experimental feature and is turned off on new decks. Everything below is staff-only: students never see the Library, and nothing you import is visible to them until you publish it yourself.
 
-- [Enabling the Shared Library](#enabling-the-shared-library) - How to enable the shared Library on your local deck.
+***
 
-- [Importing from the Library](#importing-from-the-library) - How to browse and import quests or campaigns into your own deck.
+## The idea behind it
 
-- [How Library Imports Work](#how-library-imports-work) - What gets copied, what doesn’t, and how imported content behaves.
+Reading this first explains most of the behaviour further down.
 
-- [Sharing to the Library](#sharing-to-the-library) - A preview of a planned feature for sharing your content to the Library.
+> **The Library shares complete, ready-to-use packages. Connecting them into your deck is your job.**
 
----
+A package is a campaign, or a single quest, that stands on its own. What a package cannot carry is the wiring that ties content into one particular deck: badges, ranks, and prerequisites pointing at content that was not part of the package. That wiring is different on every deck, so the deck receiving the package builds it.
 
-# Enabling the Shared Library
+This is why imported content always arrives unpublished, why an imported campaign has no prerequisite in front of it, and why the last two steps of every import belong to you. The deck that shared the package could not have done them for you, because their ranks, badges and quests are not yours.
 
-By default, each deck starts with the Shared Library disabled. To enable it, you must be the **Owner** of the deck.
+***
 
-To enable the Shared Library:
+## Turning on the Shared Library
 
-1. Click the **Admin** dropdown menu in the top-right corner.
-2. Select **Site Configuration** at the top of the dropdown.
-3. Scroll to the bottom of the page and expand the **Advanced** section.
+The Shared Library is off until someone turns it on, and only the deck **Owner** can turn it on.
 
-   > **Note:** Only the deck Owner can edit the options in this section.
+1. Open **Admin > Site Configuration**.
+2. Scroll to the bottom of the page and click **Advanced** to expand it.
+3. Tick **Enable Shared Library**.
+4. Click **Update**.
 
-4. Check the box labeled **Enable Shared Library – EXPERIMENTAL WIP**.
-5. Click the **Update** button just below it.
-6. Done! You’ve now enabled the Shared Library on your deck.
+[[/images/library/14-settings-library.png]]
 
-Have fun exploring the content others have made in the next section!
+There are two settings here:
 
----
+* **Enable Shared Library** is the master switch. With it off, the Library does not exist for your deck at all: no sidebar link, no importing, no sharing.
+* **Allow staff to export quests to the library** decides who may share *out* of your deck. With it off, only the Owner can share. With it on, any teacher can. It has no effect unless **Enable Shared Library** is also on.
 
-# Importing from the Library
+> **Note:** Only the deck Owner can change either setting. Other teachers can read them on this page, but the fields are greyed out.
 
-The Shared Library lets you import quests and campaigns that were published to a central shared deck. You can use this to bring in starter templates, reusable tasks, or entire pre-built campaigns from other teams.
+Once it is on, a **Library** entry appears in the sidebar for staff:
 
-Once the Shared Library is enabled, the **Library** tab will appear in the sidebar for staff users.
+[[/images/library/00-sidebar-library.png]]
 
-## Importing a Quest Individually
+***
 
-1. Open the **Library** tab from the sidebar. This will take you to the **Quests** tab by default.
-2. Browse or search quests, then click a quest to open its preview panel where you can see details.
-3. In the preview panel, click the **Import** button.
-4. You’ll be taken to a confirmation screen with more quest details with **Cancel** and **Import** options. Click the green **Import** button to proceed.
-5. You’ll be redirected to the **Drafts** page — all imported quests start as drafts so you can review and edit them before publishing.
+## Browsing the Library
 
-   > **Note:** A direct link to the imported quest will appear in the success message at the top of the screen.
+The Library page has two tabs, **Quests** and **Campaigns**, each showing how many items it holds. The search box searches the whole Library (not just the page you are looking at) and covers quest names, campaign names and tags.
 
-## Importing a Campaign
+[[/images/library/01-library-quests-tab.png]]
 
-When importing a campaign, **all quests within that campaign will be imported as well**. For more details on what gets copied and how it behaves, see [Importing an Entire Campaign](#importing-an-entire-campaign).
+Click any row to expand a preview of that quest, with an **Import Quest** button:
 
-1. Open the **Library** tab from the sidebar and navigate to the **Campaigns** tab.
-2. Browse or search for campaigns.
-3. In the **Actions** column, click the **Import** button next to the campaign you want to bring into your deck.
-4. You’ll be taken to a confirmation screen showing the campaign details, along with **Cancel** and **Import** options. Click the green **Import** button to continue.
+[[/images/library/02-quest-preview.png]]
 
-   > **Note:** You can also click **View Details** from the same column to preview the campaign. This shows the same information as the confirmation page, but without the import buttons.
+The **Campaigns** tab lists each campaign with its quest count and total XP. The **Action** column has two buttons: an information button that opens the campaign and every quest in it for reading, and a download button that starts the import.
 
-5. Below the campaign description is a list of all quests included in the campaign. Each one has a collapsible preview — similar to the **Quests** tab — where you can view quest details and optionally import individual quests instead of the entire campaign.
-6. After confirming, you’ll be redirected to the **Inactive** page — all imported campaigns start as inactive so you can review and edit them before publishing.
+[[/images/library/05-library-campaigns-tab.png]]
 
-   > **Note:** A direct link to the imported campaign will appear in the success message at the top of the screen.
+The information button opens the campaign's contents. Expanding a quest there gives you an **Import Quest** button, so you can take a single quest out of a campaign instead of the whole thing.
 
----
+[[/images/library/18-campaign-detail.png]]
 
-# How Library Imports Work
+***
 
-When you import content from the Shared Library, it is **copied** into your deck — not linked. This means you are free to edit quests and campaigns without affecting the original version in the Library. 
+## Importing from the Library
 
+Importing **copies** content into your deck. Your copy is yours: editing it never affects the Library's version, and the Library's version never changes underneath you.
 
-## Importing an Individual Quest
+### Importing a single quest
 
-This section explains what happens when you import individual quests from the Shared Library, and what data is preserved during the process.
+1. Open **Library** from the sidebar. The **Quests** tab opens by default.
+2. Browse or search, then click a quest to expand its preview.
+3. Click **Import Quest**.
+4. A confirmation page shows the quest exactly as it will arrive, including its XP, tags and prerequisites. Click the green **Import**.
 
-When you import a single quest:
+   [[/images/library/03-import-quest-confirm.png]]
 
-- A **copy** of the quest is created in your deck.
-- The imported quest appears in your **Drafts**, allowing you to review and edit it before publishing.
-- Key data like **XP**, **badges**, **objectives**, and **content sections** are preserved.
-- If the quest is part of a campaign in the Library, the **campaign is not imported** with it.
-- The quest includes a hidden reference to its original source. This is currently used to prevent importing the same quest more than once.
-- If you need a second copy of an imported quest, use the **Copy** button on the quest in your own deck — not the Library import again.
+5. You land on your **Drafts** tab, where the quest is waiting.
 
+   [[/images/library/04-import-quest-result.png]]
 
-## Importing an Entire Campaign
+A quest imported on its own arrives **with no campaign**, even if it belonged to one in the Library. Importing the campaign is what brings the campaign.
 
-When you import a campaign:
+### Importing a campaign
 
-- The campaign and **all its quests** are copied into your deck.
-- The campaign appears under your **Inactive** campaigns.
-- All associated quests are imported as **drafts**, just like when importing individually.
-- The campaign structure — including **quest order**, **XP totals**, and **badges** — is preserved.
-- You can activate and publish the campaign once you've made any desired changes.
+Importing a campaign brings every published quest in it, along with the gating between those quests.
 
-> **Note:** You can still preview and import individual quests from within a campaign before importing the full thing — useful if you only want a specific quest.
+1. Open **Library** and go to the **Campaigns** tab.
+2. Click the download button in the **Action** column.
+3. Confirm on the next page.
 
-### Overwriting Behavior
+   [[/images/library/06-import-campaign-confirm.png]]
 
-If one or more quests in the campaign were already imported individually and then edited, **those edits will be overwritten** when you import the full campaign.
+4. You land on your **Inactive** campaigns tab, where the campaign is waiting.
 
-To preserve your changes:
+   [[/images/library/07-import-campaign-result.png]]
 
-1. **Copy** any edited quests before importing the campaign. The **Copy** button in your deck creates a new version that will not be overwritten.
-2. Import the campaign as normal.
-3. Replace the newly imported (unmodified) versions with your edited copies inside the campaign.
+### After you import: the two steps that are yours
 
-This extra step is temporary — future versions may allow more flexible merging or conflict resolution.
-
----
-
-# Sharing to the Library
-
-This feature is not yet available, but it’s planned for future development.
-
-The goal of **Sharing to the Library** is to allow deck owners to publish selected quests or entire campaigns to the Shared Library, making them available for import by other decks. This would make it easier to:
-
-- Share standardized templates
-- Contribute reusable quests to your organization
-- Keep content in sync across multiple decks
-
-The ability to publish content will likely be restricted to **deck owners** and may involve an approval step or visibility controls.
-
-> **Note:** No content from your deck is shared to the Library unless explicitly published. Until this feature is released, the Library remains read-only.
-
-Stay tuned — we’ll update this section once the implementation is complete.
+Imported content arrives **unpublished** and with **````
